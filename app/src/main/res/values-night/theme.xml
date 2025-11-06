@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <style name="Theme.ClienteApp" parent="Theme.MaterialComponents.DayNight.DarkActionBar">
+        <item name="colorPrimary">@color/colorPrimary</item>
+        <item name="colorPrimaryDark">@color/colorPrimaryDark</item>
+        <item name="colorAccent">@color/colorAccent</item>
+        <item name="android:colorBackground">@color/backgroundDark</item>
+        <item name="materialButtonStyle">@style/Widget.Button.Custom</item>
+        <item name="android:textColor">@color/textLight</item>
+    </style>
+
+    <style name="Theme.ClienteApp.NoActionBar">
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
+    </style>
+
+    <style name="Widget.Button.Custom" parent="Widget.MaterialComponents.Button">
+        <item name="backgroundTint">@color/buttonDark</item>
+        <item name="android:textColor">@color/textLight</item>
+        <item name="cornerRadius">12dp</item>
+        <item name="android:padding">10dp</item>
+        <item name="android:stateListAnimator">@null</item>
+    </style>
+
+</resources>

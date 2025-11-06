@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Tema principal de la app -->
+    <style name="Theme.ClienteApp" parent="Theme.MaterialComponents.DayNight.DarkActionBar">
+        <!-- Colores -->
+        <item name="colorPrimary">@color/colorPrimary</item>
+        <item name="colorPrimaryDark">@color/colorPrimaryDark</item>
+        <item name="colorAccent">@color/colorAccent</item>
+
+        <!-- Fondo base -->
+        <item name="android:colorBackground">@color/backgroundDark</item>
+
+        <!-- Que los MaterialButton usen nuestro estilo -->
+        <item name="materialButtonStyle">@style/Widget.Button.Custom</item>
+
+        <!-- Texto por defecto -->
+        <item name="android:textColor">@color/textLight</item>
+    </style>
+
+    <!-- Versión sin action bar (por si querés usar esta en el manifest) -->
+    <style name="Theme.ClienteApp.NoActionBar">
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
+    </style>
+
+    <!-- Botones personalizados -->
+    <style name="Widget.Button.Custom" parent="Widget.MaterialComponents.Button">
+        <!-- ojo: SIN android: -->
+        <item name="backgroundTint">@color/buttonDark</item>
+        <item name="android:textColor">@color/textLight</item>
+        <item name="cornerRadius">12dp</item>
+        <item name="android:padding">10dp</item>
+        <!-- sin animación de elevación -->
+        <item name="android:stateListAnimator">@null</item>
+    </style>
+
+</resources>

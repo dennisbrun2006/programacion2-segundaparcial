@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- paleta oscura -->
+    <color name="colorPrimary">#1E293B</color>        <!-- azul gris oscuro -->
+    <color name="colorPrimaryDark">#0F172A</color>    <!-- casi negro -->
+    <color name="colorAccent">#3B82F6</color>         <!-- azul de acento -->
+
+    <color name="backgroundDark">#111827</color>      <!-- fondo general -->
+    <color name="textLight">#E2E8F0</color>           <!-- texto claro -->
+    <color name="textHint">#94A3B8</color>            <!-- texto tenue/gris -->
+    <color name="buttonDark">#1E40AF</color>          <!-- botones -->
+    <color name="divider">#334155</color>             <!-- líneas separadoras -->
+</resources>
